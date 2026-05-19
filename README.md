@@ -130,6 +130,15 @@ npm run dev
 
 ---
 
+## Monitoring & Infrastructure
+
+| Service | Dashboard | Purpose |
+|---------|-----------|---------|
+| LangSmith | [smith.langchain.com](https://smith.langchain.com) | LLM traces, latency, token usage |
+| Pinecone | [app.pinecone.io](https://app.pinecone.io) | Vector DB — index: `askmydoc` |
+
+---
+
 ## JD Skills Covered
 
 | Skill | How |
